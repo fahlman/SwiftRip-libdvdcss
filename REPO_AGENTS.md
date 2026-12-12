@@ -42,8 +42,12 @@ source, `README.md`, `INSTALL`, `NEWS`, and `.gitlab-ci.yml` are VideoLAN's.
 
 - Language: C (`c_std=c17`), built with Meson 0.60.0 or newer, as `meson.build`
   declares. Swift language mode: not applicable.
-- Compiler, SDK, and minimum macOS are not set here. SwiftRip-Tools sets and
-  records them for the builds SwiftRip uses.
+- Compiler, SDK, and minimum macOS are not set here. SwiftRip-Tools' current
+  arm64 build sets an explicit minimum macOS (`SWIFTRIP_TOOLS_MIN_MACOS` in its
+  `Scripts/lib/common.zsh`) and calls `clang` by name. The compiler version and
+  SDK come from the build environment and are not pinned. SwiftRip-Tools'
+  `REPO_AGENTS.md` says to record the versions actually used for each artifact
+  build.
 
 ## Security
 
