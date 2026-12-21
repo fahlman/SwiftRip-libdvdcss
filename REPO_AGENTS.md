@@ -41,6 +41,20 @@ There are no required checks and no GitHub Actions workflows, because nothing is
 built or published from this repository's own automation. GitHub does not run
 `.gitlab-ci.yml`.
 
+What each kind of change needs:
+
+- **`REPO_AGENTS.md` or `SECURITY.md`:** `git diff --check`, and each changed
+  statement compared with what it describes: this repository's refs, files, and
+  GitHub settings, or the SwiftRip-Tools file it names. Nothing to build.
+- **The `AGENTS.md` or `CLAUDE.md` link:** the checkout verification in
+  AgentGuidelines' `README.md`.
+- **A new version tag:** its commit is the one VideoLAN's tag for that release
+  points at. `git ls-remote` on both repositories shows this; VideoLAN's tags
+  are annotated, so compare the commit on the `^{}` line. SwiftRip-Tools' build
+  checks the tag's commit against its own pin.
+- **VideoLAN's files on `master`:** nothing here builds or tests them, and
+  SwiftRip-Tools' build doesn't cover them, because it builds a tag.
+
 ## Modules
 
 - `src/` is the library; its public headers are in `src/dvdcss/`.
