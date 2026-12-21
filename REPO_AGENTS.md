@@ -8,8 +8,8 @@ Read the shared `AGENTS.md` first. The GitHub repository is
 This repository holds SwiftRip's pinned copies of VideoLAN's libdvdcss source,
 taken from `https://code.videolan.org/videolan/libdvdcss.git`. The library
 source, `README.md`, `INSTALL`, `NEWS`, and `.gitlab-ci.yml` are VideoLAN's.
-`AGENTS.md`, `CLAUDE.md`, and this file are SwiftRip's, and are only on
-`master`.
+`AGENTS.md`, `CLAUDE.md`, `SECURITY.md`, and this file are SwiftRip's, and are
+only on `master`.
 
 ## Refs
 
@@ -51,5 +51,5 @@ source, `README.md`, `INSTALL`, `NEWS`, and `.gitlab-ci.yml` are VideoLAN's.
 
 ## Security
 
-There is no `SECURITY.md`, so the shared rule applies: tell Ryan directly.
-GitHub private vulnerability reporting is enabled.
+Report security problems as `SECURITY.md` says. GitHub private vulnerability
+reporting is enabled.
