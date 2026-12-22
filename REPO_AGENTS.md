@@ -13,7 +13,9 @@ taken from `https://code.videolan.org/videolan/libdvdcss.git`.
 - `master` is the default branch, not a release. Its `meson.build` says 1.6.0,
   but its VideoLAN source stops at `2682a4a` (January 17, 2026), 27 commits
   before the 1.6.0 tag. For a release's source, use its tag.
-- `swiftrip-1.5.0` is the branch for the 1.5.0 pin.
+- `swiftrip-1.5.0` is a branch left over from the 1.5.0 pin, at the same commit
+  as that version's tag. No SwiftRip project uses it, and newer versions get
+  only a tag.
 - `AGENTS.md`, `CLAUDE.md`, `SECURITY.md`, and this file are SwiftRip's, and are
   only on `master`. Everything else is VideoLAN's.
 
@@ -70,6 +72,8 @@ records the tools its build needs.
   GitHub release here.
 - This repository has no switch for that path. fahlman/SwiftRip-Tools#22 records
   it, with the switches proposed there.
+- The only GitHub release here is for the older 1.5.0 pin, although GitHub marks
+  it as the latest. SwiftRip-Tools' pin says which version is in use.
 - No release process is recorded as approved for this repository.
 
 ## Project rules
